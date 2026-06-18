@@ -1,0 +1,29 @@
+# API Keys and Secrets
+.env
+*.env
+secrets.json
+
+# Databases
+*.db
+*.sqlite
+
+# Python virtual environment and cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node dependencies and build folders
+node_modules/
+dist/
+.npm/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Agent configs
+.agents/
+.gemini/
